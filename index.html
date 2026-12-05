@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md. Rashedul Islam | Environmental Science and Sustainability</title>
+  <meta name="description" content="Portfolio of Md. Rashedul Islam: environmental science and sustainability auditing, open-source environmental toolkits and publications.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">Md. Rashedul Islam</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch colour theme">
+        <span id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero wrap">
+      <img class="portrait" src="avatar.jpg" alt="Portrait of Md. Rashedul Islam" width="200" height="200">
+      <div class="hero-text">
+        <p class="eyebrow">Environmental science and sustainability auditing</p>
+        <h1>Md. Rashedul Islam</h1>
+        <p class="lede">
+          I work on water and air quality, industrial effluent treatment, coastal carbon
+          and sustainability in the textile sector, and I build open-source Python tools
+          on the same topics as my publications.
+        </p>
+        <p class="affil">Lamar University</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/rashedulislamenv">GitHub</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=k-cowZ4AAAAJ&amp;hl=en">Google Scholar</a>
+          <a class="btn" href="https://www.linkedin.com/in/rashedtanvir/">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap stats" aria-label="Summary">
+      <div class="stat"><span class="stat-num" id="stat-projects">5</span><span class="stat-label">open-source toolkits</span></div>
+      <div class="stat"><span class="stat-num" id="stat-tools">20</span><span class="stat-label">command-line tools</span></div>
+      <div class="stat"><span class="stat-num" id="stat-pubs">10</span><span class="stat-label">publications listed</span></div>
+      <div class="stat"><span class="stat-num" id="stat-years">2023&ndash;2026</span><span class="stat-label">publication years</span></div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>Research areas</h2>
+      <div class="areas" id="areas"></div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <div class="section-head">
+        <h2>Open-source projects</h2>
+        <p class="muted" id="projects-status" role="status">Loading live data from GitHub&hellip;</p>
+      </div>
+      <p class="section-note">
+        Each toolkit is MIT-licensed and ships with unit tests and synthetic example data.
+        They are research and screening tools; every README lists its simplifications and limitations.
+      </p>
+      <div class="cards" id="project-cards"></div>
+    </section>
+
+    <section id="publications" class="wrap section">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <p class="muted" id="pub-count" role="status"></p>
+      </div>
+      <div class="filters">
+        <div class="chips" id="pub-chips" role="group" aria-label="Filter publications by area"></div>
+        <label class="search">
+          <span class="sr-only">Search publications</span>
+          <input id="pub-search" type="search" placeholder="Search titles, co-authors, venues">
+        </label>
+      </div>
+      <ol class="pubs" id="pub-list"></ol>
+      <p class="section-note">
+        The full, current list with citation counts is on
+        <a href="https://scholar.google.com/citations?user=k-cowZ4AAAAJ&amp;hl=en">Google Scholar</a>.
+      </p>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Contact</h2>
+      <p>The best ways to reach me are LinkedIn, or an issue on the relevant GitHub repository for questions about the software.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/rashedtanvir/">Message on LinkedIn</a>
+        <a class="btn" href="https://github.com/rashedulislamenv">GitHub profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>&copy; <span id="year">2026</span> Md. Rashedul Islam. Project data on this page is loaded live from the GitHub API.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
